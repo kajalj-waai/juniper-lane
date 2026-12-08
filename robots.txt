@@ -1,0 +1,3 @@
+# Juniper Lane practice website (fictional business for a training workshop)
+User-agent: *
+Allow: /

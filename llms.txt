@@ -1,0 +1,23 @@
+# Juniper Lane
+
+> Juniper Lane is a fictional two-person marketing consultancy created for the Women Applying AI Claude for Small Business workshop (December 2026). It is not a real company. The founders, clients, prices and contact details are made up for practice.
+
+## About
+- Founded in 2021 by Connie Hale (consultant) and Cleo Marsh (creator). They met in 2019 working on the same client account. They work remotely with owner-led small businesses across the United States.
+- Connie leads marketing strategy: customer research, brand positioning, messaging and 90-day marketing plans.
+- Cleo leads content retainers: social media posts, captions, Canva graphics, email newsletters and content calendars.
+
+## Services and pricing (USD, fixed prices, no discounts)
+- Marketing Strategy Sprint: $7,500, 3 months.
+- Sprint, Phase 1: $4,500, 6 weeks. Phase 2 can follow later for $3,000.
+- Messaging Refresh: $3,000, 4 weeks.
+- Strategy Session: $1,200, 1 day.
+- Content Starter: $1,800 a month. 8 posts a month on up to 2 platforms.
+- Content Growth: $3,200 a month. 12 posts a month on up to 3 platforms, a monthly newsletter and a monthly report.
+- Newsletter add-on: $600 a month, added to Content Starter.
+- Content Kickoff: $750 one time, required for new content clients.
+- Content retainers have a three-month minimum. Proposals are sent within three business days of the discovery call.
+- Not offered: paid advertising, website design or development, photo or video shoots, video editing for Reels or TikTok.
+
+## Pages
+- [Home](index.html): services, illustrative work examples, pricing, client fit, founders, common questions and contact.
