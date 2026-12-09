@@ -7,6 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Juniper Lane is a two-person marketing consultancy founded in 2021. Connie Hale leads marketing strategy and Cleo Marsh runs content retainers for owner-led small businesses. A fictional business created for a Women Applying AI workshop.">
 <meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,6 +16,7 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Juniper Lane",
+  "logo": "images/juniper-lane-logo.png",
   "description": "Marketing strategy and content for owner-led small businesses. Fictional business created for a Women Applying AI training workshop.",
   "foundingDate": "2021",
   "email": "hello@juniperlane.example",
@@ -61,15 +63,16 @@ section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
 
 <style>
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding-top:22px;padding-bottom:22px}
-.mark{font-weight:700;font-size:21px;letter-spacing:.02em;color:var(--ink);text-decoration:none}
-.mark span{color:var(--green)}
+.mark{display:block;line-height:0}
+.mark img{display:block;height:42px;width:auto}
+@media(max-width:480px){.mark img{height:34px}}
 header nav ul{display:flex;flex-wrap:wrap;gap:4px 26px;list-style:none;margin:0;padding:0}
 header nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;display:inline-block;padding:8px 0}
 header nav a:hover{color:var(--green);text-decoration:underline}
 </style>
 <header>
   <div class="wrap">
-    <a class="mark" href="#top">Juniper <span>Lane</span></a>
+    <a class="mark" href="#top"><img src="images/juniper-lane-logo-no-tagline.png" alt="Juniper Lane home" width="1000" height="208"></a>
     <nav aria-label="Main"><ul>
       <li><a href="#services">Services</a></li>
       <li><a href="#work">Work</a></li>
